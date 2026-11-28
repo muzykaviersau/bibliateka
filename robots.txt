@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://muzykaviersau.github.io/sitemap.xml
+Sitemap: https://muzykaviersau.github.io/bibliateka/sitemap.xml
