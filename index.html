@@ -160,6 +160,7 @@
 
         border-left: 1px solid rgba(216, 179, 106, 0.12);
       }
+
       .library-header {
         position: sticky;
         top: 0;
@@ -169,8 +170,13 @@
         padding-top: 40px;
         padding-bottom: 15px;
 
-        background: rgba(0, 0, 0, 0.2);
-        backdrop-filter: blur(2px);
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+          url("images/bibliateka-bg.webp");
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
       }
       .library-header,
       .collection {
@@ -183,7 +189,7 @@
         margin-bottom: 10px;
       }
       .library-type {
-        color: #9d9d9d;
+        color: #b0b0b0;
         font-size: 16px;
         letter-spacing: 1px;
         margin-bottom: 30px;
@@ -365,6 +371,25 @@
         </div>
       </div>
       <!-- library-header -->
+      <div
+        class="collection"
+        data-search="купала незалежнасць беларусь паўстань з народу нашага янка купала 25 жніўня 1991 дзень незалежнасці зянон пазьняк"
+      >
+        <h2>КУПАЛА. НЕЗАЛЕЖНАСЬЦЬ. БЕЛАРУСЬ.</h2>
+
+        <p>
+          Відэапраект паводле верша Янкі Купалы «Паўстань з народу нашага...»,
+          прысвечаны Дню Незалежнасці Беларусі.
+        </p>
+
+        <a
+          href="https://muzykaviersau.github.io/kupala-nezaleznasc-belarus/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          → Адкрыць відэапраект
+        </a>
+      </div>
 
       <div
         class="collection"
