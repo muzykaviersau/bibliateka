@@ -278,7 +278,7 @@
         .project-brand {
           position: absolute;
           top: 20px;
-          right: 29px;
+          right: 45px;
 
           z-index: 9999;
         }
@@ -286,10 +286,25 @@
           height: 90px;
         }
         .social-icons {
-          left: 90%;
+          opacity: 0;
+          visibility: visible;
+          left: 90;
+          transform: translateY(-50%);
 
-          z-index: 10000;
+          animation: mobileIconsFade 1.5s ease forwards;
+          animation-delay: 1.5s;
         }
+
+        @keyframes mobileIconsFade {
+          from {
+            opacity: 0;
+          }
+
+          to {
+            opacity: 1;
+          }
+        }
+
         .library {
           width: 100%;
           max-width: 100%;
@@ -347,7 +362,7 @@
         </a>
       </div>
 
-      <a href="index.html" title="На галоўную старонку Бібліятэкі">
+      <a href="https://muzykaviersau.github.io/" title="На галоўную">
         <img
           src="icons/mv-logo-white.png"
           alt="Музыка Вершаў"
@@ -466,11 +481,6 @@
 
       const mvLink = document.querySelector(".project-brand > a");
 
-      if (window.innerWidth <= 900) {
-        mvLink.addEventListener("click", (e) => {
-          e.preventDefault();
-        });
-      }
       const searchInput = document.getElementById("searchInput");
 
       const collections = document.querySelectorAll(".collection");
